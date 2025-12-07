@@ -1,0 +1,71 @@
+{
+  "name": "centralna-platforma-rzeczy-znalezionych",
+  "version": "1.0.0",
+  "description": "Platforma do szybkiego digitalizowania i eksportowania danych o rzeczach znalezionych do dane.gov.pl z wykorzystaniem AI (GPT-4 Vision)",
+  "type": "module",
+  "author": {
+    "name": "HackNation 2025 Team",
+    "email": "contact@example.com",
+    "url": "https://hacknation.pl"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/yourusername/centralna-platforma-rzeczy-znalezionych#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/centralna-platforma-rzeczy-znalezionych.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/centralna-platforma-rzeczy-znalezionych/issues",
+    "email": "support@example.com"
+  },
+  "keywords": [
+    "gov.pl",
+    "dane.gov.pl",
+    "rzeczy-znalezione",
+    "lost-and-found",
+    "ai",
+    "gpt-4-vision",
+    "openai",
+    "digitalizacja",
+    "urzad",
+    "hacknation",
+    "hackathon",
+    "wcag",
+    "accessibility",
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "lucide-react": "latest",
+    "leaflet": "^1.9.4",
+    "react-leaflet": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/leaflet": "^1.9.12",
+    "@vitejs/plugin-react": "^4.3.3",
+    "typescript": "^5.6.2",
+    "vite": "^5.4.10",
+    "tailwindcss": "^4.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.15.0",
+    "@typescript-eslint/parser": "^8.15.0",
+    "eslint": "^9.15.0",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "eslint-plugin-react-refresh": "^0.4.14"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}

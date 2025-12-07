@@ -1,0 +1,142 @@
+{
+  "description": "Przykładowe dane do testowania eksportu - zgodne ze standardem dane.gov.pl",
+  "version": "1.0.0",
+  "standard": "dane.gov.pl 17-field schema",
+  "items": [
+    {
+      "id": "item-1735831234567-abc123def",
+      "jst_unit": "Warszawa, Mazowieckie",
+      "category": "Dokumenty i portfele",
+      "description": "Czarny portfel skórzany marki Calvin Klein. Wewnątrz dokumenty: prawo jazdy, dowód osobisty. Stan dobry.",
+      "location": {
+        "lat": 52.2297,
+        "lng": 21.0122,
+        "address": "Plac Defilad 1, Warszawa"
+      },
+      "found_date": "2025-12-01",
+      "reception_date": "2025-12-01",
+      "storage_location": "Magazyn A, półka 12, pudełko 45",
+      "status": "W przechowaniu",
+      "contact_info": "Biuro Rzeczy Znalezionych, ul. Marszałkowska 1, tel. 22 443 44 44, rzeczy.znalezione@um.warszawa.pl",
+      "verification_question": "Jakie dokumenty były w portfelu?",
+      "photo_url": "https://example.com/items/wallet-001.jpg",
+      "ai_confidence": 0.92,
+      "item_type": "wallet",
+      "ai_description": "Black leather wallet containing identification documents",
+      "width": 640,
+      "height": 640,
+      "created_at": "2025-12-01T10:30:00Z"
+    },
+    {
+      "id": "item-1735831234568-def456ghi",
+      "jst_unit": "Warszawa, Mazowieckie",
+      "category": "Elektronika",
+      "description": "iPhone 14 Pro, kolor czarny, 256GB. Ekran bez pęknięć, etui silikonowe niebieskie. IMEI: 353012345678901",
+      "location": {
+        "lat": 52.2319,
+        "lng": 21.0067,
+        "address": "Metro Centrum, peron linii M1, Warszawa"
+      },
+      "found_date": "2025-12-02",
+      "reception_date": "2025-12-02",
+      "storage_location": "Magazyn B, sejf elektryczny, pozycja 23",
+      "status": "W przechowaniu",
+      "contact_info": "Biuro Rzeczy Znalezionych, ul. Marszałkowska 1, tel. 22 443 44 44, rzeczy.znalezione@um.warszawa.pl",
+      "verification_question": "Jaka tapeta była na ekranie blokady?",
+      "photo_url": "https://example.com/items/phone-002.jpg",
+      "ai_confidence": 0.95,
+      "item_type": "smartphone",
+      "ai_description": "Black iPhone 14 Pro with blue silicone case",
+      "width": 1024,
+      "height": 768,
+      "created_at": "2025-12-02T14:15:00Z"
+    },
+    {
+      "id": "item-1735831234569-ghi789jkl",
+      "jst_unit": "Warszawa, Mazowieckie",
+      "category": "Biżuteria",
+      "description": "Złoty pierścionek zaręczynowy z brylantem ok. 0.5 karata. Próba 585. Grawerowanie wewnątrz: 'A+M 2023'",
+      "location": {
+        "lat": 52.2356,
+        "lng": 21.0134,
+        "address": "Park Łazienkowski, ścieżka główna, Warszawa"
+      },
+      "found_date": "2025-12-03",
+      "reception_date": "2025-12-03",
+      "storage_location": "Magazyn B, sejf wartościowy, kieszeń 7",
+      "status": "W przechowaniu",
+      "contact_info": "Biuro Rzeczy Znalezionych, ul. Marszałkowska 1, tel. 22 443 44 44, rzeczy.znalezione@um.warszawa.pl",
+      "verification_question": "Co jest wygrawerowane wewnątrz pierścionka?",
+      "photo_url": "https://example.com/items/ring-003.jpg",
+      "ai_confidence": 0.88,
+      "item_type": "ring",
+      "ai_description": "Gold engagement ring with diamond, engraved inside",
+      "width": 800,
+      "height": 600,
+      "created_at": "2025-12-03T09:20:00Z"
+    },
+    {
+      "id": "item-1735831234570-jkl012mno",
+      "jst_unit": "Warszawa, Mazowieckie",
+      "category": "Klucze",
+      "description": "Pęk kluczy (5 sztuk) na breloczku z logo BMW. Klucze mieszkaniowe + pilot samochodowy. Numer na breloku: WAW-2025",
+      "location": {
+        "lat": 52.2290,
+        "lng": 21.0118,
+        "address": "Dworzec Centralny, hala główna, Warszawa"
+      },
+      "found_date": "2025-12-04",
+      "reception_date": "2025-12-04",
+      "storage_location": "Magazyn A, szafka z kluczami, rząd 3, pozycja 18",
+      "status": "W przechowaniu",
+      "contact_info": "Biuro Rzeczy Znalezionych, ul. Marszałkowska 1, tel. 22 443 44 44, rzeczy.znalezione@um.warszawa.pl",
+      "verification_question": "Jaki numer jest na breloku?",
+      "photo_url": "https://example.com/items/keys-004.jpg",
+      "ai_confidence": 0.91,
+      "item_type": "keys",
+      "ai_description": "Set of 5 keys with BMW keychain and car remote",
+      "width": 640,
+      "height": 480,
+      "created_at": "2025-12-04T16:45:00Z"
+    },
+    {
+      "id": "item-1735831234571-mno345pqr",
+      "jst_unit": "Warszawa, Mazowieckie",
+      "category": "Odzież i akcesoria",
+      "description": "Plecak sportowy Nike, kolor czarno-czerwony, rozmiar średni. Zawartość: strój sportowy, ręcznik, bidon.",
+      "location": {
+        "lat": 52.2431,
+        "lng": 21.0444,
+        "address": "Stadion Narodowy, parking wschodni, Warszawa"
+      },
+      "found_date": "2025-12-05",
+      "reception_date": "2025-12-05",
+      "storage_location": "Magazyn C, wieszak duże przedmioty, pozycja 7",
+      "status": "W przechowaniu",
+      "contact_info": "Biuro Rzeczy Znalezionych, ul. Marszałkowska 1, tel. 22 443 44 44, rzeczy.znalezione@um.warszawa.pl",
+      "verification_question": "Co było w środku plecaka?",
+      "photo_url": "https://example.com/items/backpack-005.jpg",
+      "ai_confidence": 0.89,
+      "item_type": "backpack",
+      "ai_description": "Black and red Nike sports backpack with contents",
+      "width": 1024,
+      "height": 1024,
+      "created_at": "2025-12-05T18:00:00Z"
+    }
+  ],
+  "statistics": {
+    "total_items": 5,
+    "categories": {
+      "Dokumenty i portfele": 1,
+      "Elektronika": 1,
+      "Biżuteria": 1,
+      "Klucze": 1,
+      "Odzież i akcesoria": 1
+    },
+    "average_ai_confidence": 0.91,
+    "date_range": {
+      "from": "2025-12-01",
+      "to": "2025-12-05"
+    }
+  }
+}
